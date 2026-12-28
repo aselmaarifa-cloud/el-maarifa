@@ -13,7 +13,7 @@ body{font-family:'Tajawal',sans-serif;color:var(--text);background:#fff;line-hei
 header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e6dde8;display:flex;align-items:center;justify-content:space-between;padding:10px 6%}
 header img{height:54px}
 nav a{margin-inline-start:26px;text-decoration:none;color:var(--dark);font-weight:500;transition:color .2s}
-nav a:hover{color:var(--light)}
+nav a:hover,nav a.on{color:var(--light)}
 .hero{background:linear-gradient(135deg,var(--dark),var(--main));color:#fff;padding:110px 6%;text-align:center}
 .hero h1{font-size:2.6rem;margin-bottom:14px}
 .hero p{max-width:640px;margin:0 auto 30px;opacity:.9;font-size:1.15rem}
@@ -30,7 +30,6 @@ h2{color:var(--main);font-size:1.9rem;margin-bottom:12px}
 .stats div{min-width:150px}
 .stats b{display:block;font-size:2.4rem;color:var(--main)}
 footer{background:var(--dark);color:#e8dcea;padding:40px 6%;text-align:center}
-footer a{color:#fff}
 .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}
 .reveal.show{opacity:1;transform:none}
 </style>
@@ -39,17 +38,17 @@ footer a{color:#fff}
 <header>
 <img src="logo.png" alt="جمعية المعرفة العلمية">
 <nav>
-<a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#sections">الفروع</a><a href="#contact">اتصل بنا</a>
+<a class="on" href="index.html">الرئيسية</a><a href="sections.html">الفروع</a><a href="about.html">من نحن</a><a href="contact.html">اتصل بنا</a>
 </nav>
 </header>
 
-<div class="hero" id="home">
+<div class="hero">
 <h1>جمعية المعرفة العلمية</h1>
 <p>جمعية ولائية طلابية تأسست سنة 1994، هدفها الارتقاء بالمستوى العلمي للطالب وتشجيع الإبداع.</p>
-<a class="btn" href="#about">تعرّف على الجمعية</a>
+<a class="btn" href="about.html">تعرّف على الجمعية</a>
 </div>
 
-<section id="about" class="reveal">
+<section class="reveal">
 <h2>التعريف بالجمعية</h2><div class="bar"></div>
 <p>تأسست الجمعية سنة 1994 على يد مجموعة من الطلبة بالإقامة الجامعية بوراوي عمار. يوجد مقرها حاليا بالمدرسة الوطنية المتعددة التقنيات بالحراش، وتضم مجموعة من الفروع على مستوى بعض المدارس والإقامات الجامعية.</p>
 </section>
@@ -73,24 +72,12 @@ footer a{color:#fff}
 </div>
 </section>
 
-<section id="sections" class="alt reveal">
-<h2>الفروع</h2><div class="bar"></div>
-<div class="grid">
-<div class="card">فرع المدرسة الوطنية المتعددة التقنيات</div>
-<div class="card">فرع المدرسة الوطنية العليا للري</div>
-<div class="card">فرع الإقامة الجامعية بوراوي عمار</div>
-<div class="card">فرع عالية</div>
-</div>
+<section class="alt reveal" style="text-align:center">
+<h2>اكتشف فروعنا</h2><div class="bar" style="margin:0 auto 30px"></div>
+<a class="btn" style="background:var(--main);color:#fff" href="sections.html">الفروع</a>
 </section>
 
-<section id="contact" class="reveal">
-<h2>اتصل بنا</h2><div class="bar"></div>
-<p>البريد الإلكتروني: <a href="mailto:as.elmaarifa@gmail.com">as.elmaarifa@gmail.com</a></p>
-<p>الهاتف: 0540998557</p>
-<p>العنوان: 10 شارع الإخوة أودق، الحراش 16200</p>
-</section>
-
-<footer>© 2026 جمعية المعرفة العلمية - Association Scientifique El-Maarifa</footer>
+<footer>© 2026 جمعية المعرفة العلمية - Association Scientifique El-Maarifa<br><a style="color:#fff" href="contact.html">اتصل بنا</a></footer>
 
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')}),{threshold:.15});
