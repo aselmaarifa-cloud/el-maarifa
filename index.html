@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جمعية المعرفة العلمية | El-Maarifa</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#2e1533;--main:#6a2a6e;--mid:#7a2e7e;--light:#9b4f9e;--bg:#f6f3f7;--text:#2b2230}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;color:var(--text);background:#fff;line-height:1.8}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e6dde8;display:flex;align-items:center;justify-content:space-between;padding:10px 6%}
+header img{height:54px}
+nav a{margin-inline-start:26px;text-decoration:none;color:var(--dark);font-weight:500;transition:color .2s}
+nav a:hover{color:var(--light)}
+.hero{background:linear-gradient(135deg,var(--dark),var(--main));color:#fff;padding:110px 6%;text-align:center}
+.hero h1{font-size:2.6rem;margin-bottom:14px}
+.hero p{max-width:640px;margin:0 auto 30px;opacity:.9;font-size:1.15rem}
+.btn{display:inline-block;background:#fff;color:var(--main);padding:12px 32px;border-radius:4px;text-decoration:none;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+section{padding:80px 6%}
+h2{color:var(--main);font-size:1.9rem;margin-bottom:12px}
+.bar{width:60px;height:4px;background:var(--light);margin-bottom:30px}
+.alt{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#fff;border-top:4px solid var(--main);padding:26px;box-shadow:0 2px 10px rgba(0,0,0,.07);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 10px 24px rgba(106,42,110,.18)}
+.stats{display:flex;flex-wrap:wrap;gap:30px;justify-content:center;text-align:center}
+.stats div{min-width:150px}
+.stats b{display:block;font-size:2.4rem;color:var(--main)}
+footer{background:var(--dark);color:#e8dcea;padding:40px 6%;text-align:center}
+footer a{color:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}
+.reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<header>
+<img src="logo.png" alt="جمعية المعرفة العلمية">
+<nav>
+<a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#sections">الفروع</a><a href="#contact">اتصل بنا</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>جمعية المعرفة العلمية</h1>
+<p>جمعية ولائية طلابية تأسست سنة 1994، هدفها الارتقاء بالمستوى العلمي للطالب وتشجيع الإبداع.</p>
+<a class="btn" href="#about">تعرّف على الجمعية</a>
+</div>
+
+<section id="about" class="reveal">
+<h2>التعريف بالجمعية</h2><div class="bar"></div>
+<p>تأسست الجمعية سنة 1994 على يد مجموعة من الطلبة بالإقامة الجامعية بوراوي عمار. يوجد مقرها حاليا بالمدرسة الوطنية المتعددة التقنيات بالحراش، وتضم مجموعة من الفروع على مستوى بعض المدارس والإقامات الجامعية.</p>
+</section>
+
+<section class="alt reveal">
+<div class="stats">
+<div><b>1994</b>سنة التأسيس</div>
+<div><b>4</b>فروع</div>
+<div><b>+30</b>سنة من النشاط</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>أهداف الجمعية</h2><div class="bar"></div>
+<div class="grid">
+<div class="card">رفع المستوى العلمي للطالب</div>
+<div class="card">توجيه الأطروحات نحو الاهتمامات العلمية المعاصرة المتعلقة بالبيئة والاقتصاد وغيرها</div>
+<div class="card">خلق روح الإبداع واكتشاف المواهب في مختلف الميادين وتطويرها</div>
+<div class="card">ترقية عمل الجمعية مواكبة للتطور العلمي والتكنولوجي</div>
+<div class="card">التعاون مع الجمعيات والهيئات والسلطات في المجال العلمي</div>
+</div>
+</section>
+
+<section id="sections" class="alt reveal">
+<h2>الفروع</h2><div class="bar"></div>
+<div class="grid">
+<div class="card">فرع المدرسة الوطنية المتعددة التقنيات</div>
+<div class="card">فرع المدرسة الوطنية العليا للري</div>
+<div class="card">فرع الإقامة الجامعية بوراوي عمار</div>
+<div class="card">فرع عالية</div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>اتصل بنا</h2><div class="bar"></div>
+<p>البريد الإلكتروني: <a href="mailto:as.elmaarifa@gmail.com">as.elmaarifa@gmail.com</a></p>
+<p>الهاتف: 0540998557</p>
+<p>العنوان: 10 شارع الإخوة أودق، الحراش 16200</p>
+</section>
+
+<footer>© 2026 جمعية المعرفة العلمية - Association Scientifique El-Maarifa</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
